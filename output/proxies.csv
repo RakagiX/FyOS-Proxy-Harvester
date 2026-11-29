@@ -1,28 +1,25 @@
 protocol,ip,port,proxy,anonymity,latency_ms,tcp_rtt_ms,country_code,country,city,isp,egress_ip
-http,167.99.8.113,8013,167.99.8.113:8013,Elite,46,7.9,US,United States,North Bergen,"DigitalOcean, LLC",167.99.8.113
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,65,8.0,US,United States,Chase City,Microsoft Corporation,20.98.234.24
-http,129.153.97.250,9443,129.153.97.250:9443,Elite,338,56.3,US,United States,Phoenix,Oracle Corporation,129.153.97.250
-http,34.105.252.3,3128,34.105.252.3:3128,Elite,407,79.3,GB,United Kingdom,London,Google LLC,34.105.164.240
-http,103.237.102.191,11111,103.237.102.191:11111,Elite,474,95.2,DE,Germany,Frankfurt am Main,Zenlayer Inc,103.237.102.191
-http,173.212.207.102,1214,173.212.207.102:1214,Elite,479,96.4,FR,France,Lauterbourg,Contabo GmbH,173.212.207.102
-http,34.43.46.91,80,34.43.46.91:80,Elite,482,31.1,US,United States,San Jose,Google LLC,34.143.61.41
-http,34.43.46.91,443,34.43.46.91:443,Elite,483,31.0,US,United States,San Jose,Google LLC,34.143.61.41
-http,65.109.184.151,8443,65.109.184.151:8443,Elite,520,104.1,FI,Finland,Helsinki,Hetzner Online GmbH,65.109.184.151
-http,138.68.60.8,8080,138.68.60.8:8080,Elite,871,67.0,US,United States,San Jose,"DigitalOcean, LLC",138.68.60.8
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1058,201.5,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,4.144.146.21,80,4.144.146.21:80,Elite,1138,224.4,SG,Singapore,Singapore,Microsoft Corporation,20.44.210.140
-http,185.222.30.155,31623,185.222.30.155:31623,Elite,1164,582,NL,Netherlands,Gemeente Aa en Hunze,Anton Levin,185.222.30.155
-http,154.92.133.66,8080,154.92.133.66:8080,Elite,1216,230.6,JP,Japan,Tokyo,STACKS INC,156.59.16.4
-http,120.136.23.170,8800,120.136.23.170:8800,Elite,1302,240.9,CN,China,Beijing,China Unicom Beijing Province Network,103.114.193.70
-http,45.198.11.164,9191,45.198.11.164:9191,Elite,1314,1277.8,ID,Indonesia,Jakarta,Indonesia Network Information Center,103.172.71.165
-http,125.25.167.135,80,125.25.167.135:80,Elite,1323,1296.3,TH,Thailand,Bangkok,TOT Public Company Limited,125.25.167.135
-http,120.136.23.176,8800,120.136.23.176:8800,Elite,1334,238.0,CN,China,Beijing,China Unicom Beijing Province Network,103.114.193.70
-http,120.136.23.70,8800,120.136.23.70:8800,Elite,1363,241.3,CN,China,Beijing,China Unicom Beijing Province Network,103.114.193.70
-http,45.158.169.36,8443,45.158.169.36:8443,Elite,1466,103.1,LV,Latvia,Riga,CGI GLOBAL LIMITED,45.158.169.36
-http,181.119.224.25,8080,181.119.224.25:8080,Elite,1729,105.0,EC,Ecuador,Guayaquil,UFINET PANAMA S.A.,181.119.224.25
-http,177.234.217.235,999,177.234.217.235:999,Elite,1838,1138.3,EC,Ecuador,Quito,UFINET PANAMA S.A.,177.234.217.92
-http,62.201.217.194,8080,62.201.217.194:8080,Elite,1849,924,IQ,Iraq,Sulaymaniyah,IQ Networks for Data and Internet Services Ltd,62.201.217.194
-http,161.22.33.169,999,161.22.33.169:999,Elite,1955,977,VE,Venezuela,Caracas,"THUNDERNET, C.A.",161.22.33.168
-http,177.234.217.85,999,177.234.217.85:999,Elite,2005,1002,EC,Ecuador,Quito,UFINET PANAMA S.A.,177.234.217.83
-http,20.33.10.132,443,20.33.10.132:443,Elite,2085,224.6,ZA,South Africa,Johannesburg,Microsoft Corporation,20.33.10.79
-http,89.43.133.229,8080,89.43.133.229:8080,Elite,2356,1178,SY,Syrian Arab Republic,Saraqib,High Speed For Internet Services L.L.C,89.43.133.229
+http,192.220.34.66,443,192.220.34.66:443,Elite,141,23.8,US,United States,Los Angeles,"NTT America, Inc.",192.220.34.66
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,221,54.8,US,United States,Chase City,Microsoft Corporation,20.98.234.24
+http,34.43.46.91,80,34.43.46.91:80,Elite,304,37.4,US,United States,San Jose,Google LLC,34.143.61.41
+http,34.43.46.91,443,34.43.46.91:443,Elite,424,35.9,US,United States,San Jose,Google LLC,34.143.61.41
+http,103.237.102.191,11111,103.237.102.191:11111,Elite,637,141.3,DE,Germany,Frankfurt am Main,Zenlayer Inc,103.237.102.191
+http,173.212.207.102,1214,173.212.207.102:1214,Elite,651,144.2,FR,France,Lauterbourg,Contabo GmbH,173.212.207.102
+http,65.109.184.151,8443,65.109.184.151:8443,Elite,755,163.0,FI,Finland,Helsinki,Hetzner Online GmbH,65.109.184.151
+http,154.92.133.66,8080,154.92.133.66:8080,Elite,930,165.3,JP,Japan,Tokyo,STACKS INC,156.59.16.4
+http,34.96.238.40,8080,34.96.238.40:8080,Elite,964,156.3,HK,Hong Kong,Hong Kong,Google LLC,34.96.238.40
+http,4.144.146.21,80,4.144.146.21:80,Elite,1002,183.7,SG,Singapore,Singapore,Microsoft Corporation,20.44.210.140
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1078,213.2,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,102.244.78.61,8082,102.244.78.61:8082,Elite,1259,193.7,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,1260,194.6,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
+http,102.244.78.61,8084,102.244.78.61:8084,Elite,1266,194.6,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1271,195.9,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
+http,102.244.78.61,8081,102.244.78.61:8081,Elite,1272,197.0,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
+http,102.244.78.61,8086,102.244.78.61:8086,Elite,1276,195.3,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
+http,102.244.78.61,8089,102.244.78.61:8089,Elite,1277,197.9,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
+http,45.158.169.36,8443,45.158.169.36:8443,Elite,1456,574.7,LV,Latvia,Riga,CGI GLOBAL LIMITED,45.158.169.36
+http,158.101.152.7,7890,158.101.152.7:7890,Elite,1673,108.4,JP,Japan,Inzai,Oracle Corporation,158.101.152.7
+http,193.233.90.71,40000,193.233.90.71:40000,Elite,1688,844,RU,Russian Federation,Saint Petersburg,AEZA GROUP LLC,193.233.90.71
+http,20.33.10.79,443,20.33.10.79:443,Elite,2066,265.1,ZA,South Africa,Johannesburg,Microsoft Corporation,20.33.10.79
+http,129.153.97.250,9443,129.153.97.250:9443,Elite,2167,3.4,US,United States,Phoenix,Oracle Corporation,129.153.97.250
+http,103.173.162.237,8818,103.173.162.237:8818,Elite,2456,1228,ID,Indonesia,Nagreg,Indonesia Network Information Center,103.173.162.237
