@@ -1,35 +1,32 @@
 protocol,ip,port,proxy,anonymity,latency_ms,tcp_rtt_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,53,3.0,US,United States,Chase City,Microsoft Corporation,20.98.234.24
-http,129.153.97.250,9443,129.153.97.250:9443,Elite,319,53.0,US,United States,Phoenix,Oracle Corporation,129.153.97.250
-http,173.212.207.102,1214,173.212.207.102:1214,Elite,570,102.4,FR,France,Lauterbourg,Contabo GmbH,173.212.207.102
-http,165.154.162.73,8888,165.154.162.73:8888,Elite,700,58.8,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY HK LIMITED,165.154.162.73
-http,158.247.125.5,9443,158.247.125.5:9443,Elite,763,74.9,CO,Colombia,Cota,Oracle Corporation,158.247.125.5
-http,103.237.102.191,11111,103.237.102.191:11111,Elite,836,89.5,DE,Germany,Frankfurt am Main,Zenlayer Inc,103.237.102.191
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1056,209.8,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,4.144.146.21,80,4.144.146.21:80,Elite,1153,227.7,SG,Singapore,Singapore,Microsoft Corporation,20.44.210.140
-http,102.244.78.61,8084,102.244.78.61:8084,Elite,1155,164.0,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1155,165.5,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8081,102.244.78.61:8081,Elite,1157,164.4,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1157,165.6,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8089,102.244.78.61:8089,Elite,1164,165.2,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1192,165.9,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,154.92.133.66,8080,154.92.133.66:8080,Elite,1208,218.8,JP,Japan,Tokyo,STACKS INC,156.59.16.4
-http,181.78.195.137,999,181.78.195.137:999,Elite,1258,629,EC,Ecuador,Naranjito,UFINET PANAMA S.A.,205.235.1.36
-http,120.136.23.170,8800,120.136.23.170:8800,Elite,1273,228.0,CN,China,Beijing,China Unicom Beijing Province Network,103.114.193.70
-http,120.136.23.70,8800,120.136.23.70:8800,Elite,1277,229.0,CN,China,Beijing,China Unicom Beijing Province Network,103.114.193.70
-http,38.226.243.145,8080,38.226.243.145:8080,Elite,1277,241.9,ID,Indonesia,Bandung,Indonesia Network Information Center,38.226.243.145
-http,45.198.10.169,9191,45.198.10.169:9191,Elite,1280,1264.6,ID,Indonesia,Jakarta,Indonesia Network Information Center,45.198.11.189
-http,185.196.182.22,8080,185.196.182.22:8080,Elite,1308,654,AL,Albania,Krumë,shqiponjaisp.al LLC,185.196.182.22
-http,34.96.238.40,8080,34.96.238.40:8080,Elite,1316,208.3,HK,Hong Kong,Hong Kong,Google LLC,34.96.238.40
-http,180.190.84.78,8082,180.190.84.78:8082,Elite,1391,235.1,PH,Philippines,Manila,"Globe Telecom GMCR,INC",49.144.26.107
-http,24.153.226.234,8056,24.153.226.234:8056,Elite,1417,708,US,United States,Dallas,Charter Communications Inc,24.153.226.234
-http,103.150.12.175,8080,103.150.12.175:8080,Elite,1555,777,ID,Indonesia,Bandung,PT Primacom Interbuana,103.150.12.175
-http,27.49.76.149,8082,27.49.76.149:8082,Elite,1579,789,PH,Philippines,Manila,ComClark Network & Technology Corp,27.49.76.149
-http,191.44.71.163,8080,191.44.71.163:8080,Elite,1617,141.0,SY,Syrian Arab Republic,Damascus,High Speed For Internet Services L.L.C,201.4.65.68
-http,62.146.235.9,8080,62.146.235.9:8080,Elite,1642,236.4,SG,Singapore,Singapore,Contabo Asia Private Limited,62.146.235.9
-http,203.192.217.6,8080,203.192.217.6:8080,Elite,1781,890,IN,India,Mumbai,ONEOTT INTERTAINMENT LIMITED,203.192.217.6
-http,187.245.202.17,999,187.245.202.17:999,Elite,1899,80.8,MX,Mexico,Tuxtepec,"Mega Cable, S.A. de C.V.",187.245.202.17
-http,34.43.46.91,443,34.43.46.91:443,Elite,1935,29.3,US,United States,San Jose,Google LLC,34.96.25.91
-http,43.161.205.36,80,43.161.205.36:80,Elite,2146,204.0,HK,Hong Kong,Hong Kong,Shenzhen Tencent Computer Systems Company Limited,43.161.205.36
-http,42.112.14.230,2115,42.112.14.230:2115,Elite,2341,266.8,VN,Viet Nam,Hanoi,FPT Telecom Company,171.253.93.127
-http,139.135.141.12,8095,139.135.141.12:8095,Elite,2480,1240,PH,Philippines,Puerto Princesa,ComClark Network & Technology Corp,139.135.141.12
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,282,60.8,US,United States,Chase City,Microsoft Corporation,20.98.234.24
+http,144.124.251.24,10277,144.124.251.24:10277,Elite,768,151.3,NL,Netherlands,Amsterdam,SERVERS TECH FZCO,144.124.251.24
+http,144.124.251.24,10526,144.124.251.24:10526,Elite,779,151.8,NL,Netherlands,Amsterdam,SERVERS TECH FZCO,144.124.251.24
+http,144.124.251.24,10610,144.124.251.24:10610,Elite,780,1165.6,NL,Netherlands,Amsterdam,SERVERS TECH FZCO,144.124.251.24
+http,144.124.251.24,10667,144.124.251.24:10667,Elite,784,148.5,NL,Netherlands,Amsterdam,SERVERS TECH FZCO,144.124.251.24
+http,144.124.251.24,10428,144.124.251.24:10428,Elite,791,395,NL,Netherlands,Amsterdam,SERVERS TECH FZCO,144.124.251.24
+http,31.77.18.217,10001,31.77.18.217:10001,Elite,804,402,SE,Sweden,Stockholm,PLAY2GO - FZCO,31.77.18.217
+http,144.124.251.24,10747,144.124.251.24:10747,Elite,818,1174.8,NL,Netherlands,Amsterdam,SERVERS TECH FZCO,144.124.251.24
+http,43.161.205.36,80,43.161.205.36:80,Elite,827,146.3,HK,Hong Kong,Hong Kong,Shenzhen Tencent Computer Systems Company Limited,43.161.205.36
+http,144.124.251.24,10646,144.124.251.24:10646,Elite,828,414,NL,Netherlands,Amsterdam,SERVERS TECH FZCO,144.124.251.24
+http,144.124.251.24,10081,144.124.251.24:10081,Elite,844,168.9,NL,Netherlands,Amsterdam,SERVERS TECH FZCO,144.124.251.24
+http,144.124.251.24,10122,144.124.251.24:10122,Elite,844,1212.7,NL,Netherlands,Amsterdam,SERVERS TECH FZCO,144.124.251.24
+http,151.243.208.159,1080,151.243.208.159:1080,Elite,850,179.1,FI,Finland,Helsinki,HOSTKEY B.V.,151.243.208.159
+http,144.124.251.24,10601,144.124.251.24:10601,Elite,897,192.3,NL,Netherlands,Amsterdam,SERVERS TECH FZCO,144.124.251.24
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1062,208.5,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,129.153.97.250,9443,129.153.97.250:9443,Elite,1202,601,US,United States,Phoenix,Oracle Corporation,129.153.97.250
+http,103.237.102.191,11111,103.237.102.191:11111,Elite,1209,148.6,DE,Germany,Frankfurt am Main,Zenlayer Inc,103.237.102.191
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1316,208.8,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
+http,102.244.78.61,8084,102.244.78.61:8084,Elite,1325,208.8,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,1330,209.8,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
+http,102.244.78.61,8082,102.244.78.61:8082,Elite,1332,208.8,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
+http,102.244.78.61,8081,102.244.78.61:8081,Elite,1381,208.7,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
+http,187.190.127.212,8081,187.190.127.212:8081,Elite,1489,744,MX,Mexico,Puerto Vallarta,"TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.",187.190.127.212
+http,144.124.251.24,10099,144.124.251.24:10099,Elite,1786,893,NL,Netherlands,Amsterdam,SERVERS TECH FZCO,144.124.251.24
+http,165.154.7.156,8888,165.154.7.156:8888,Elite,1904,146.9,HK,Hong Kong,Hong Kong,UCLOUD INFORMATION TECHNOLOGY HK LIMITED,165.154.7.156
+http,103.101.98.117,8080,103.101.98.117:8080,Elite,1947,216.5,BD,Bangladesh,Dhaka,BD Max Online,103.101.98.28
+http,144.124.251.24,10443,144.124.251.24:10443,Elite,1969,984,NL,Netherlands,Amsterdam,SERVERS TECH FZCO,144.124.251.24
+http,38.44.17.142,999,38.44.17.142:999,Elite,2011,1005,DO,Dominican Republic,Yamasa,"REYNOSO, S.R.L.",38.44.17.142
+http,103.187.23.29,40000,103.187.23.29:40000,Elite,2052,1026,BD,Bangladesh,Dhaka,ExonHost,103.187.23.29
+http,144.124.251.24,10815,144.124.251.24:10815,Elite,2062,1031,NL,Netherlands,Amsterdam,SERVERS TECH FZCO,144.124.251.24
+http,210.8.69.103,808,210.8.69.103:808,Elite,2262,218.2,AU,Australia,Sydney,AAPT Limited,210.8.69.103
