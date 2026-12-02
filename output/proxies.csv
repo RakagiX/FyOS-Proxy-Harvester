@@ -1,37 +1,50 @@
 protocol,ip,port,proxy,anonymity,latency_ms,tcp_rtt_ms,country_code,country,city,isp,egress_ip
-http,45.55.139.13,5533,45.55.139.13:5533,Elite,48,7.4,US,United States,Clifton,"DigitalOcean, LLC",45.55.139.13
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,65,7.4,US,United States,Chase City,Microsoft Corporation,20.98.234.24
-http,34.43.46.91,80,34.43.46.91:80,Elite,198,26.0,US,United States,San Jose,Google LLC,34.143.60.169
-http,173.212.207.102,1214,173.212.207.102:1214,Elite,463,89.6,FR,France,Lauterbourg,Contabo GmbH,173.212.207.102
-http,103.237.102.191,11111,103.237.102.191:11111,Elite,485,94.5,DE,Germany,Frankfurt am Main,Zenlayer Inc,103.237.102.191
-http,129.153.97.250,9443,129.153.97.250:9443,Elite,521,53.2,US,United States,Phoenix,Oracle Corporation,129.153.97.250
-http,31.77.18.217,10001,31.77.18.217:10001,Elite,557,1146.8,SE,Sweden,Stockholm,PLAY2GO - FZCO,31.77.18.217
-http,165.154.162.73,8888,165.154.162.73:8888,Elite,741,62.5,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY HK LIMITED,165.154.162.73
-http,180.34.95.17,8080,180.34.95.17:8080,Elite,878,162.9,JP,Japan,Yokohama,"NTT DOCOMO BUSINESS,Inc.",180.34.95.17
-http,38.50.165.122,999,38.50.165.122:999,Elite,899,449,DO,Dominican Republic,Dajabon,"NEXTELECOM, S.R.L.",38.50.165.125
-http,178.92.120.194,5000,178.92.120.194:5000,Elite,1014,197.2,IN,India,Mumbai,OVH SAS,178.92.120.194
-http,165.154.7.156,8888,165.154.7.156:8888,Elite,1040,197.7,HK,Hong Kong,Hong Kong,UCLOUD INFORMATION TECHNOLOGY HK LIMITED,165.154.7.156
-http,149.104.29.39,20000,149.104.29.39:20000,Elite,1052,192.2,HK,Hong Kong,Hong Kong,LUCIDACLOUD LIMITED,149.104.29.39
-http,4.144.146.21,80,4.144.146.21:80,Elite,1143,222.8,SG,Singapore,Singapore,Microsoft Corporation,20.44.210.140
-http,102.244.78.61,8084,102.244.78.61:8084,Elite,1144,164.9,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1148,184.6,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,20.33.10.79,80,20.33.10.79:80,Elite,1153,217.1,ZA,South Africa,Johannesburg,Microsoft Corporation,20.33.10.79
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1154,179.6,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8081,102.244.78.61:8081,Elite,1154,183.6,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1156,165.1,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,47.254.213.60,1082,47.254.213.60:1082,Elite,1159,227.2,MY,Malaysia,Kuala Lumpur,"Alibaba US Technology Co., Ltd.",47.254.213.60
-http,177.234.217.85,999,177.234.217.85:999,Elite,1161,580,EC,Ecuador,Quito,UFINET PANAMA S.A.,177.234.217.83
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1164,186.3,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,47.254.213.60,1081,47.254.213.60:1081,Elite,1167,225.0,MY,Malaysia,Kuala Lumpur,"Alibaba US Technology Co., Ltd.",47.254.213.60
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1245,245.0,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,45.195.91.59,8080,45.195.91.59:8080,Elite,1250,235.9,IN,India,Dadri,CtrlS,45.195.91.59
-http,120.136.23.176,8800,120.136.23.176:8800,Elite,1261,227.1,CN,China,Beijing,China Unicom Beijing Province Network,103.114.193.74
-http,120.136.23.170,8800,120.136.23.170:8800,Elite,1269,232.4,CN,China,Beijing,China Unicom Beijing Province Network,103.114.193.74
-http,177.234.217.43,999,177.234.217.43:999,Elite,1321,660,EC,Ecuador,Quito,UFINET PANAMA S.A.,177.234.217.42
-http,182.52.113.106,8080,182.52.113.106:8080,Elite,1342,671,TH,Thailand,Samut Sakhon,TOT Public Company Limited,182.52.113.106
-http,102.244.78.61,8089,102.244.78.61:8089,Elite,1373,179.8,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,38.41.0.60,11201,38.41.0.60:11201,Elite,1602,801,VE,Venezuela,Caracas,MDS TELECOM C.A.,38.41.27.150
-http,181.78.195.136,999,181.78.195.136:999,Elite,1811,905,EC,Ecuador,Naranjito,UFINET PANAMA S.A.,205.235.1.36
-http,45.43.60.220,8080,45.43.60.220:8080,Elite,1833,916,JP,Japan,Tokyo,UCLOUD INFORMATION TECHNOLOGY HK LIMITED,45.43.60.220
-http,43.161.205.36,80,43.161.205.36:80,Elite,1859,197.4,HK,Hong Kong,Hong Kong,Shenzhen Tencent Computer Systems Company Limited,43.161.205.36
-http,103.244.243.155,3128,103.244.243.155:3128,Elite,1966,375.0,IN,India,Dinhata,Meghbela Cable & Broadband Services P Ltd,103.244.243.155
+http,45.55.139.13,5533,45.55.139.13:5533,Elite,221,51.4,US,United States,Clifton,"DigitalOcean, LLC",45.55.139.13
+http,34.43.46.91,443,34.43.46.91:443,Elite,224,31.0,US,United States,San Jose,Google LLC,34.143.61.41
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,233,46.5,US,United States,Chase City,Microsoft Corporation,20.98.234.24
+http,34.43.46.91,80,34.43.46.91:80,Elite,238,31.7,US,United States,San Jose,Google LLC,34.143.48.191
+http,165.154.162.73,8888,165.154.162.73:8888,Elite,275,46.1,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY HK LIMITED,165.154.162.73
+http,45.174.76.182,999,45.174.76.182:999,Elite,320,160,MX,Mexico,Chihuahua,NIDIX NETWORKS S.A. DE C.V.,45.174.76.182
+http,45.5.94.243,999,45.5.94.243:999,Elite,375,61.8,MX,Mexico,Saltillo,"Señal Interactiva, S.A De C.V",45.5.94.243
+http,138.122.184.167,999,138.122.184.167:999,Elite,435,72.8,MX,Mexico,Merida,Eva Virginia Castillo Chan,189.51.168.173
+http,177.229.193.69,999,177.229.193.69:999,Elite,512,256,MX,Mexico,Jose Maria Morelos,"Mega Cable, S.A. de C.V.",177.229.193.69
+http,69.171.214.160,999,69.171.214.160:999,Elite,580,1100.4,MX,Mexico,Cortazar,Alejandro Uballe Montoya,69.171.214.174
+http,173.212.207.102,1214,173.212.207.102:1214,Elite,653,143.5,FR,France,Lauterbourg,Contabo GmbH,173.212.207.102
+http,8.243.167.51,999,8.243.167.51:999,Elite,784,392,CO,Colombia,Bogota,"Level 3 Parent, LLC",8.243.167.51
+http,158.247.125.5,9443,158.247.125.5:9443,Elite,815,1127.6,CO,Colombia,Funza,Oracle Corporation,158.247.125.5
+http,201.91.248.67,20183,201.91.248.67:20183,Elite,867,1189.1,BR,Brazil,Sao Paulo,TELEFÔNICA BRASIL S.A,201.91.248.67
+http,187.108.238.122,8080,187.108.238.122:8080,Elite,891,445,BR,Brazil,Sao Paulo,UFINET BRASIL S.A.,187.108.238.122
+http,45.65.226.40,999,45.65.226.40:999,Elite,898,1238.7,AR,Argentina,Moron,SOLUTION LAN S.A,45.65.226.40
+http,190.104.35.30,8081,190.104.35.30:8081,Elite,982,491,AR,Argentina,Ituzaingo,Jumpnet Soluciones de Internet S.R.L.,190.104.35.30
+http,4.144.146.21,80,4.144.146.21:80,Elite,1004,195.4,SG,Singapore,Singapore,Microsoft Corporation,20.44.210.140
+http,158.101.152.7,7890,158.101.152.7:7890,Elite,1026,513,JP,Japan,Inzai,Oracle Corporation,158.101.152.7
+http,176.88.65.162,8080,176.88.65.162:8080,Elite,1029,514,TR,Turkey,Istanbul,Superonline Iletisim Hizmetleri A.S.,176.88.65.162
+http,103.237.102.191,11111,103.237.102.191:11111,Elite,1058,139.5,DE,Germany,Frankfurt am Main,Zenlayer Inc,103.237.102.191
+http,122.52.184.149,8082,122.52.184.149:8082,Elite,1067,174.4,PH,Philippines,Manila,Philippine Long Distance Telephone Co.,112.203.199.117
+http,154.18.255.115,1111,154.18.255.115:1111,Elite,1097,1216.4,ID,Indonesia,Kelurahan Karawang Wetan,Indonesia Network Information Center,154.18.255.115
+http,124.83.103.89,8082,124.83.103.89:8082,Elite,1099,176.6,PH,Philippines,San Jose,Philippine Long Distance Telephone Co.,124.83.103.89
+http,103.132.40.72,8080,103.132.40.72:8080,Elite,1106,201.1,ID,Indonesia,Wonosobo,Indonesia Network Information Center,103.132.40.72
+http,42.1.92.175,8080,42.1.92.175:8080,Elite,1126,204.8,VN,Viet Nam,Nha Trang,MOBIFONE Corporation,42.1.92.175
+http,45.198.11.183,9191,45.198.11.183:9191,Elite,1128,200.9,ID,Indonesia,Jakarta,Indonesia Network Information Center,45.198.11.183
+http,59.153.82.236,8080,59.153.82.236:8080,Elite,1146,573,ID,Indonesia,Jakarta,PT Asia Teknologi Solusi,59.153.82.236
+http,179.49.115.201,8080,179.49.115.201:8080,Elite,1221,610,HN,Honduras,San Luis,ASOCIACION DE SERVICIO DE INTERNET S. DE RL.,170.245.59.113
+http,163.223.105.86,5052,163.223.105.86:5052,Elite,1250,1266.9,PH,Philippines,Ormoc,Queens link technology Inc.,163.223.105.86
+http,86.104.84.62,8080,86.104.84.62:8080,Elite,1297,272.3,IR,Iran,Tehran,Iran Telecommunication Company PJS,86.104.84.62
+http,154.201.126.44,8080,154.201.126.44:8080,Elite,1317,247.1,IN,India,Dadri,CtrlS,154.201.126.44
+http,120.136.23.70,8800,120.136.23.70:8800,Elite,1429,1196.8,CN,China,Beijing,China Unicom Beijing Province Network,103.114.193.70
+http,102.244.78.61,8081,102.244.78.61:8081,Elite,1430,189.0,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
+http,125.22.79.106,80,125.22.79.106:80,Elite,1446,1298.4,IN,India,Chennai,Bharti Airtel Limited,125.22.79.106
+http,102.244.78.61,8089,102.244.78.61:8089,Elite,1462,188.8,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
+http,102.244.78.61,8086,102.244.78.61:8086,Elite,1470,188.8,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
+http,103.119.101.59,8080,103.119.101.59:8080,Elite,1477,738,BD,Bangladesh,Dhaka,Dot Internet,103.119.101.59
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1480,188.9,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
+http,163.227.248.51,8818,163.227.248.51:8818,Elite,1528,197.5,ID,Indonesia,Sukabumi,PT Rajasa Sinergi Komunikasi,163.227.248.51
+http,120.136.23.170,8800,120.136.23.170:8800,Elite,1652,1193.0,CN,China,Beijing,China Unicom Beijing Province Network,103.114.193.70
+http,193.33.157.101,8080,193.33.157.101:8080,Elite,1694,185.0,TR,Turkey,Osmaniye,High Speed For Internet Services L.L.C,79.98.32.17
+http,182.52.149.68,80,182.52.149.68:80,Elite,1795,1205.9,TH,Thailand,Bangkok,TOT Public Company Limited,182.52.149.68
+http,222.127.206.145,8085,222.127.206.145:8085,Elite,1906,198.5,PH,Philippines,Manila,Globe Telecom Inc.,222.127.206.145
+http,103.139.232.73,83,103.139.232.73:83,Elite,2032,1272.8,IN,India,Jagdishpur,Nandbalaji Connecting Zone Pvt. Ltd.,103.137.218.166
+http,45.180.26.1,999,45.180.26.1:999,Elite,2150,1075,CL,Chile,Ovalle,Roberto Mena Oyarzun Comunicaciones Eirl,201.236.21.58
+http,190.8.164.71,999,190.8.164.71:999,Elite,2212,1106,VE,Venezuela,Valencia,"CORPORACION FIBEX TELECOM, C.A.",190.8.164.66
+http,129.153.97.250,9443,129.153.97.250:9443,Elite,2350,38.2,US,United States,Phoenix,Oracle Corporation,129.153.97.250
+http,182.52.113.61,80,182.52.113.61:80,Elite,2488,205.9,TH,Thailand,Samut Sakhon,TOT Public Company Limited,182.52.113.61
