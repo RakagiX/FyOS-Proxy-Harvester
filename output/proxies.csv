@@ -1,16 +1,18 @@
 protocol,ip,port,proxy,anonymity,latency_ms,tcp_rtt_ms,country_code,country,city,isp,egress_ip
-http,129.153.97.250,9443,129.153.97.250:9443,Elite,264,132,US,United States,Phoenix,Oracle Corporation,129.153.97.250
-http,209.97.150.167,3128,209.97.150.167:3128,Elite,302,70.7,US,United States,Clifton,"DigitalOcean, LLC",209.97.150.167
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,348,76.0,US,United States,Chase City,Microsoft Corporation,20.98.234.24
-http,192.154.208.112,8000,192.154.208.112:8000,Elite,412,38.9,US,United States,Los Angeles,VIVID-HOSTING LLC,107.77.212.185
-http,103.237.102.191,11111,103.237.102.191:11111,Elite,695,153.9,DE,Germany,Frankfurt am Main,Zenlayer Inc,103.237.102.191
-http,128.199.202.122,8080,128.199.202.122:8080,Elite,893,161.6,SG,Singapore,Singapore,"DigitalOcean, LLC",128.199.202.122
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1016,204.2,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1483,206.3,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,42.112.14.230,2078,42.112.14.230:2078,Elite,1486,190.8,VN,Viet Nam,Hanoi,FPT Telecom Company,42.112.14.230
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1493,206.5,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1504,207.1,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8081,102.244.78.61:8081,Elite,1519,221.9,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8084,102.244.78.61:8084,Elite,1737,216.1,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,177.3.207.6,80,177.3.207.6:80,Elite,1799,168.3,SG,Singapore,Singapore,Baxet Group Inc.,177.3.207.6
-http,34.43.46.91,443,34.43.46.91:443,Elite,2399,51.7,US,United States,San Jose,Google LLC,34.96.25.91
+http,34.43.46.91,443,34.43.46.91:443,Elite,237,30.7,US,United States,San Jose,Google LLC,34.143.61.41
+http,129.153.97.250,9443,129.153.97.250:9443,Elite,319,53.7,US,United States,Phoenix,Oracle Corporation,129.153.97.250
+http,180.34.95.17,8080,180.34.95.17:8080,Elite,823,155.6,JP,Japan,Yokohama,"NTT DOCOMO BUSINESS,Inc.",180.34.95.17
+http,4.144.146.21,80,4.144.146.21:80,Elite,1143,223.6,SG,Singapore,Singapore,Microsoft Corporation,23.98.123.27
+http,45.194.3.132,8080,45.194.3.132:8080,Elite,1173,218.5,IN,India,Dadri,CtrlS,45.194.3.132
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1187,254.0,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,103.76.91.110,8080,103.76.91.110:8080,Elite,1211,235.4,ID,Indonesia,Bekasi,Indonesia Network Information Center,103.76.91.110
+http,113.53.29.245,80,113.53.29.245:80,Elite,1431,255.4,TH,Thailand,Bangkok,TOT Public Company Limited,113.53.29.245
+http,131.0.120.162,9292,131.0.120.162:9292,Elite,1603,1151.9,BR,Brazil,Estrela do Norte,ICENET TELECOMUNICACOES LTDA - ME,131.0.120.162
+http,158.247.125.5,9443,158.247.125.5:9443,Elite,1773,82.6,CO,Colombia,Funza,Oracle Corporation,158.247.125.5
+http,45.232.0.2,8080,45.232.0.2:8080,Elite,1896,160.8,AR,Argentina,San Miguel de Tucuman,SISTEMAS INFORMATICOS S.A.S. INTERFLASH,45.232.0.2
+http,116.104.52.124,2108,116.104.52.124:2108,Elite,1914,242.3,VN,Viet Nam,Thuan Thanh,Viettel Group,42.112.14.230
+http,110.74.195.34,25,110.74.195.34:25,Elite,2170,1085,KH,Cambodia,Phnom Penh,"EZECOM CO., LTD.",110.74.195.34
+http,103.147.134.137,8080,103.147.134.137:8080,Elite,2291,1145,ID,Indonesia,Pagantenan,Indonesia Network Information Center,103.147.134.137
+http,190.237.238.1,999,190.237.238.1:999,Elite,2334,144.9,PE,Peru,Paijan,INTEGRATEL PERÚ S.A.A.,190.237.238.1
+http,201.4.69.46,8080,201.4.69.46:8080,Elite,2440,1220,TR,Turkey,Kilis,High Speed For Internet Services L.L.C,201.4.69.46
+http,201.165.187.253,999,201.165.187.253:999,Elite,2455,69.0,MX,Mexico,Las Margaritas,"Mega Cable, S.A. de C.V.",201.165.187.253
