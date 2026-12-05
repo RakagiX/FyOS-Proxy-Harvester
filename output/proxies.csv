@@ -1,10 +1,20 @@
 protocol,ip,port,proxy,anonymity,latency_ms,tcp_rtt_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,290,62.2,US,United States,Chase City,Microsoft Corporation,20.98.234.24
-http,167.99.8.113,8017,167.99.8.113:8017,Elite,830,67.9,US,United States,North Bergen,"DigitalOcean, LLC",167.99.8.113
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1331,205.2,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8089,102.244.78.61:8089,Elite,1332,205.0,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8081,102.244.78.61:8081,Elite,1336,206.9,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1340,204.9,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1342,202.7,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1344,200.4,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8084,102.244.78.61:8084,Elite,1574,206.7,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
+http,34.43.46.91,80,34.43.46.91:80,Elite,188,26.5,US,United States,San Jose,Google LLC,34.143.61.41
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,215,107,US,United States,Chase City,Microsoft Corporation,20.98.234.24
+http,34.43.46.91,443,34.43.46.91:443,Elite,448,21.0,US,United States,San Jose,Google LLC,34.143.61.41
+http,158.247.125.5,9443,158.247.125.5:9443,Elite,799,94.2,CO,Colombia,Funza,Oracle Corporation,158.247.125.5
+http,180.34.95.17,8080,180.34.95.17:8080,Elite,968,137.8,JP,Japan,Yokohama,"NTT DOCOMO BUSINESS,Inc.",180.34.95.17
+http,4.144.146.21,80,4.144.146.21:80,Elite,1105,196.2,SG,Singapore,Singapore,Microsoft Corporation,23.98.123.27
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1169,229.6,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,102.244.78.61,8081,102.244.78.61:8081,Elite,1188,180.3,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
+http,102.244.78.61,8082,102.244.78.61:8082,Elite,1200,183.4,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,1204,181.5,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
+http,102.244.78.61,8084,102.244.78.61:8084,Elite,1213,178.7,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
+http,102.244.78.61,8086,102.244.78.61:8086,Elite,1213,192.3,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
+http,103.208.101.34,8080,103.208.101.34:8080,Elite,1439,719,ID,Indonesia,Cikatomas,PT Tidar Lintas Nusa,103.208.101.34
+http,20.33.10.132,443,20.33.10.132:443,Elite,1476,738,ZA,South Africa,Johannesburg,Microsoft Corporation,20.33.10.79
+http,34.96.238.40,8080,34.96.238.40:8080,Elite,1638,180.3,HK,Hong Kong,Hong Kong,Google LLC,34.96.238.40
+http,179.52.37.238,999,179.52.37.238:999,Elite,1964,982,DO,Dominican Republic,Pedro Brand,Compañía Dominicana de Teléfonos S. A.,179.52.37.238
+http,173.212.207.102,1214,173.212.207.102:1214,Elite,2078,1243.6,FR,France,Lauterbourg,Contabo GmbH,173.212.207.102
+http,181.121.65.62,999,181.121.65.62:999,Elite,2412,1176.1,PY,Paraguay,Encarnacion,Telecel S.A.,181.121.65.62
+http,182.253.143.136,8080,182.253.143.136:8080,Elite,2468,1234,ID,Indonesia,Semarang,BIZNET NETWORKS,182.253.143.136
