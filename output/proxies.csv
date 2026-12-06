@@ -1,18 +1,19 @@
 protocol,ip,port,proxy,anonymity,latency_ms,tcp_rtt_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,301,67.7,US,United States,Chase City,Microsoft Corporation,20.98.234.24
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1034,192.4,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,168.110.106.228,20202,168.110.106.228:20202,Elite,1098,143.0,KR,South Korea,Chuncheon,Oracle Corporation,192.253.229.199
-http,4.144.146.21,80,4.144.146.21:80,Elite,1134,162.6,SG,Singapore,Singapore,Microsoft Corporation,23.98.123.27
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1323,204.5,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1327,208.5,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1340,204.7,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8081,102.244.78.61:8081,Elite,1341,208.6,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,129.153.97.250,9443,129.153.97.250:9443,Elite,1341,38.4,US,United States,Phoenix,Oracle Corporation,129.153.97.250
-http,102.244.78.61,8084,102.244.78.61:8084,Elite,1342,206.1,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8089,102.244.78.61:8089,Elite,1353,204.7,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1362,206.9,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,34.43.46.91,80,34.43.46.91:80,Elite,1500,59.1,US,United States,San Jose,Google LLC,34.143.21.175
-http,109.202.17.151,8090,109.202.17.151:8090,Elite,1678,1249.0,RU,Russian Federation,Novosibirsk,JSC ER-Telecom Holding,109.202.17.159
-http,173.212.207.102,1214,173.212.207.102:1214,Elite,1822,223.2,FR,France,Lauterbourg,Contabo GmbH,173.212.207.102
-http,45.232.0.2,8080,45.232.0.2:8080,Elite,2172,1086,AR,Argentina,San Miguel de Tucuman,SISTEMAS INFORMATICOS S.A.S. INTERFLASH,45.232.0.2
-http,103.176.96.179,8090,103.176.96.179:8090,Elite,2261,1130,ID,Indonesia,Purwakarta,Indonesia Network Information Center,103.176.96.179
+http,77.42.95.221,8889,77.42.95.221:8889,Elite,959,115.6,FI,Finland,Helsinki,Hetzner Online GmbH,92.119.17.207
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1028,197.9,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,45.190.13.17,999,45.190.13.17:999,Elite,1063,531,HN,Honduras,Puerto Cortez,AIR NETWORK S. DE R. L. DE C.V.,45.190.13.19
+http,42.116.226.92,8080,42.116.226.92:8080,Elite,1290,1274.6,VN,Viet Nam,Ho Chi Minh City,FPT Telecom Company,42.116.226.92
+http,165.22.99.36,8018,165.22.99.36:8018,Elite,1308,222.3,SG,Singapore,Singapore,"DigitalOcean, LLC",165.22.99.36
+http,45.194.2.104,8080,45.194.2.104:8080,Elite,1405,215.4,IN,India,Dadri,CtrlS,45.194.2.104
+http,212.175.50.76,8085,212.175.50.76:8085,Elite,1467,1202.2,TR,Turkey,Ankara,Turk Telekomunikasyon Anonim Sirketi,212.175.50.76
+http,165.154.7.156,8888,165.154.7.156:8888,Elite,1660,198.7,HK,Hong Kong,Hong Kong,UCLOUD INFORMATION TECHNOLOGY HK LIMITED,165.154.7.156
+http,217.154.195.87,8888,217.154.195.87:8888,Elite,1740,108.2,DE,Germany,Berlin,IONOS SE,217.154.195.87
+http,45.195.91.59,8080,45.195.91.59:8080,Elite,1789,214.6,IN,India,Dadri,CtrlS,45.195.91.59
+http,103.112.44.197,8085,103.112.44.197:8085,Elite,1908,1293.8,ID,Indonesia,Ciracap,PT Globalnet Multi Data,103.112.44.197
+http,180.191.98.117,8080,180.191.98.117:8080,Elite,1979,1269.4,PH,Philippines,Abuyog,"Globe Telecom GMCR,INC",180.191.98.117
+http,185.196.182.22,8080,185.196.182.22:8080,Elite,2186,1093,AL,Albania,Krumë,shqiponjaisp.al LLC,185.196.182.22
+http,185.194.190.28,8080,185.194.190.28:8080,Elite,2235,92.3,DE,Germany,Frankfurt am Main,NetConnect Innovations LLC,164.90.218.215
+http,206.135.80.74,999,206.135.80.74:999,Elite,2235,1117,MX,Mexico,Mexico City,IENTC S DE RL DE CV,206.135.80.74
+http,203.192.217.6,8080,203.192.217.6:8080,Elite,2290,1145,IN,India,Mumbai,ONEOTT INTERTAINMENT LIMITED,203.192.217.6
+http,45.179.246.65,999,45.179.246.65:999,Elite,2325,1162,CO,Colombia,Acevedo,GENIONET TELECOMUNICACIONES S.A.S,45.179.246.75
+http,103.48.68.28,83,103.48.68.28:83,Elite,2333,1166,IN,India,Hyderabad,Country Online Services PVT LTD,103.48.68.28
