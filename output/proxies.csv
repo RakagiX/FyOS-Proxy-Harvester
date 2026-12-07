@@ -1,19 +1,23 @@
 protocol,ip,port,proxy,anonymity,latency_ms,tcp_rtt_ms,country_code,country,city,isp,egress_ip
-http,77.42.95.221,8889,77.42.95.221:8889,Elite,959,115.6,FI,Finland,Helsinki,Hetzner Online GmbH,92.119.17.207
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1028,197.9,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,45.190.13.17,999,45.190.13.17:999,Elite,1063,531,HN,Honduras,Puerto Cortez,AIR NETWORK S. DE R. L. DE C.V.,45.190.13.19
-http,42.116.226.92,8080,42.116.226.92:8080,Elite,1290,1274.6,VN,Viet Nam,Ho Chi Minh City,FPT Telecom Company,42.116.226.92
-http,165.22.99.36,8018,165.22.99.36:8018,Elite,1308,222.3,SG,Singapore,Singapore,"DigitalOcean, LLC",165.22.99.36
-http,45.194.2.104,8080,45.194.2.104:8080,Elite,1405,215.4,IN,India,Dadri,CtrlS,45.194.2.104
-http,212.175.50.76,8085,212.175.50.76:8085,Elite,1467,1202.2,TR,Turkey,Ankara,Turk Telekomunikasyon Anonim Sirketi,212.175.50.76
-http,165.154.7.156,8888,165.154.7.156:8888,Elite,1660,198.7,HK,Hong Kong,Hong Kong,UCLOUD INFORMATION TECHNOLOGY HK LIMITED,165.154.7.156
-http,217.154.195.87,8888,217.154.195.87:8888,Elite,1740,108.2,DE,Germany,Berlin,IONOS SE,217.154.195.87
-http,45.195.91.59,8080,45.195.91.59:8080,Elite,1789,214.6,IN,India,Dadri,CtrlS,45.195.91.59
-http,103.112.44.197,8085,103.112.44.197:8085,Elite,1908,1293.8,ID,Indonesia,Ciracap,PT Globalnet Multi Data,103.112.44.197
-http,180.191.98.117,8080,180.191.98.117:8080,Elite,1979,1269.4,PH,Philippines,Abuyog,"Globe Telecom GMCR,INC",180.191.98.117
-http,185.196.182.22,8080,185.196.182.22:8080,Elite,2186,1093,AL,Albania,Krumë,shqiponjaisp.al LLC,185.196.182.22
-http,185.194.190.28,8080,185.194.190.28:8080,Elite,2235,92.3,DE,Germany,Frankfurt am Main,NetConnect Innovations LLC,164.90.218.215
-http,206.135.80.74,999,206.135.80.74:999,Elite,2235,1117,MX,Mexico,Mexico City,IENTC S DE RL DE CV,206.135.80.74
-http,203.192.217.6,8080,203.192.217.6:8080,Elite,2290,1145,IN,India,Mumbai,ONEOTT INTERTAINMENT LIMITED,203.192.217.6
-http,45.179.246.65,999,45.179.246.65:999,Elite,2325,1162,CO,Colombia,Acevedo,GENIONET TELECOMUNICACIONES S.A.S,45.179.246.75
-http,103.48.68.28,83,103.48.68.28:83,Elite,2333,1166,IN,India,Hyderabad,Country Online Services PVT LTD,103.48.68.28
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,71,7.5,US,United States,Chase City,Microsoft Corporation,20.98.234.24
+http,47.254.122.220,5443,47.254.122.220:5443,Elite,362,1077.1,US,United States,Los Angeles,"Alibaba US Technology Co., Ltd.",47.254.122.220
+http,165.245.214.21,8080,165.245.214.21:8080,Elite,464,98.0,DE,Germany,Frankfurt am Main,"DigitalOcean, LLC",165.245.214.21
+http,45.167.125.63,999,45.167.125.63:999,Elite,556,1095.9,CO,Colombia,Popayan,SEPCOM COMUNICACIONES SAS,190.68.0.102
+http,34.43.46.91,443,34.43.46.91:443,Elite,596,30.7,US,United States,San Jose,Google LLC,34.143.48.191
+http,185.89.156.2,44224,185.89.156.2:44224,Elite,824,114.2,AL,Albania,Elbasan,Albanian Telecommunications Union SH. P.K.,185.89.156.2
+http,102.244.78.61,8089,102.244.78.61:8089,Elite,1121,160.7,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
+http,102.244.78.61,8084,102.244.78.61:8084,Elite,1129,159.6,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
+http,158.101.152.7,7890,158.101.152.7:7890,Elite,1190,595,JP,Japan,Inzai,Oracle Corporation,158.101.152.7
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1212,253.3,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,103.155.167.230,8070,103.155.167.230:8070,Elite,1299,1265.1,ID,Indonesia,Bekasi,Indonesia Network Information Center,103.155.167.230
+http,103.131.19.41,8080,103.131.19.41:8080,Elite,1299,1273.5,ID,Indonesia,Laren,Indonesia Network Information Center,103.131.19.41
+http,129.153.97.250,9443,129.153.97.250:9443,Elite,1403,701,US,United States,Phoenix,Oracle Corporation,129.153.97.250
+http,43.161.205.36,80,43.161.205.36:80,Elite,1496,209.8,HK,Hong Kong,Hong Kong,Shenzhen Tencent Computer Systems Company Limited,43.161.205.36
+http,38.211.76.154,999,38.211.76.154:999,Elite,1637,818,CO,Colombia,Garzon,FIBERNET TV SAS,38.211.76.153
+http,222.127.54.16,8080,222.127.54.16:8080,Elite,1703,1263.4,PH,Philippines,Cebu City,Globe Telecom Inc.,222.127.54.16
+http,186.167.83.178,999,186.167.83.178:999,Elite,1762,1181.5,VE,Venezuela,Caracas,Corporacion Digitel C.A.,186.167.83.178
+http,101.36.112.205,1081,101.36.112.205:1081,Elite,2113,1056,HK,Hong Kong,Hong Kong,UCLOUD INFORMATION TECHNOLOGY HK LIMITED,101.36.112.205
+http,165.99.194.184,8080,165.99.194.184:8080,Elite,2174,1087,ID,Indonesia,Pucakwangi,PT Network Bumi Saridin,165.99.194.184
+http,182.52.136.70,80,182.52.136.70:80,Elite,2240,262.9,TH,Thailand,Mueang Nonthaburi,TOT Public Company Limited,182.52.136.70
+http,1.1.189.58,8080,1.1.189.58:8080,Elite,2266,1133,TH,Thailand,Chai Buri,TOT Public Company Limited,1.1.189.58
+http,103.155.198.163,8080,103.155.198.163:8080,Elite,2293,1146,ID,Indonesia,Bekasi,PT Lintas Jaringan Nusantara,103.155.198.163
