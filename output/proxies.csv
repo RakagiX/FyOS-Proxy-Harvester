@@ -1,27 +1,10 @@
 protocol,ip,port,proxy,anonymity,latency_ms,tcp_rtt_ms,country_code,country,city,isp,egress_ip
-http,209.97.150.167,3128,209.97.150.167:3128,Elite,153,36.7,US,United States,Clifton,"DigitalOcean, LLC",209.97.150.167
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,163,54.8,US,United States,Chase City,Microsoft Corporation,20.98.234.24
-http,34.43.46.91,80,34.43.46.91:80,Elite,243,20.9,US,United States,San Jose,Google LLC,34.143.48.191
-http,34.43.46.91,443,34.43.46.91:443,Elite,253,20.6,US,United States,San Jose,Google LLC,34.143.48.191
-http,161.35.70.249,80,161.35.70.249:80,Elite,592,137.5,DE,Germany,Frankfurt am Main,"DigitalOcean, LLC",161.35.70.249
-http,158.247.125.5,9443,158.247.125.5:9443,Elite,837,89.1,CO,Colombia,Funza,Oracle Corporation,158.247.125.5
-http,165.154.7.156,8888,165.154.7.156:8888,Elite,930,181.6,HK,Hong Kong,Hong Kong,UCLOUD INFORMATION TECHNOLOGY HK LIMITED,165.154.7.156
-http,43.161.205.36,80,43.161.205.36:80,Elite,1020,177.0,HK,Hong Kong,Hong Kong,Shenzhen Tencent Computer Systems Company Limited,43.161.205.36
-http,119.93.128.161,8082,119.93.128.161:8082,Elite,1052,526,PH,Philippines,Tiaong,Philippine Long Distance Telephone Co.,180.190.25.50
-http,158.58.187.50,8080,158.58.187.50:8080,Elite,1117,196.4,IR,Iran,Tehran,Faraso Samaneh Pasargad Ltd.,104.167.26.43
-http,65.108.203.36,28080,65.108.203.36:28080,Elite,1170,133.4,FI,Finland,Helsinki,Hetzner Online GmbH,77.111.246.50
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1174,245.8,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1202,181.6,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8081,102.244.78.61:8081,Elite,1205,177.8,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8084,102.244.78.61:8084,Elite,1212,180.6,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8089,102.244.78.61:8089,Elite,1212,182.6,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1229,184.8,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1443,180.4,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1449,180.1,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,154.201.127.230,8080,154.201.127.230:8080,Elite,1474,240.1,IN,India,Dadri,CtrlS,154.201.127.230
-http,185.181.8.174,808,185.181.8.174:808,Elite,1577,121.7,NL,Netherlands,Amsterdam,Kamatera Inc,103.45.247.206
-http,43.153.28.68,3128,43.153.28.68:3128,Elite,1585,1056.7,US,United States,San Jose,Shenzhen Tencent Computer Systems Company Limited,43.153.28.68
-http,218.223.166.155,8080,218.223.166.155:8080,Elite,1698,849,JP,Japan,Tokyo,FAMILY NET JAPAN INCORPORATED,218.223.166.155
-http,20.33.10.79,80,20.33.10.79:80,Elite,1715,251.4,ZA,South Africa,Johannesburg,Microsoft Corporation,20.33.10.79
-http,173.212.207.102,1214,173.212.207.102:1214,Elite,2029,1205.0,FR,France,Lauterbourg,Contabo GmbH,173.212.207.102
-http,177.234.217.83,999,177.234.217.83:999,Elite,2367,1183,EC,Ecuador,Quito,UFINET PANAMA S.A.,177.234.217.83
+http,209.97.150.167,3128,209.97.150.167:3128,Elite,149,32.8,US,United States,Clifton,"DigitalOcean, LLC",209.97.150.167
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,175,37.0,US,United States,Chase City,Microsoft Corporation,20.98.234.24
+http,167.99.8.113,8017,167.99.8.113:8017,Elite,318,68.5,US,United States,North Bergen,"DigitalOcean, LLC",167.99.8.113
+http,167.99.8.113,8009,167.99.8.113:8009,Elite,340,45.0,US,United States,North Bergen,"DigitalOcean, LLC",167.99.8.113
+http,158.58.187.50,8080,158.58.187.50:8080,Elite,1271,204.2,IR,Iran,Tehran,Faraso Samaneh Pasargad Ltd.,94.20.158.175
+http,154.201.126.44,8080,154.201.126.44:8080,Elite,1346,260.9,IN,India,Dadri,CtrlS,154.201.126.44
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1494,230.5,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,185.181.8.174,808,185.181.8.174:808,Elite,1639,126.3,NL,Netherlands,Amsterdam,Kamatera Inc,103.45.247.206
+http,210.8.69.101,808,210.8.69.101:808,Elite,2412,1288.8,AU,Australia,Canberra,AAPT Limited,210.8.69.101
