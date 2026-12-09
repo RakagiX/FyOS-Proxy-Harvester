@@ -1,11 +1,12 @@
 protocol,ip,port,proxy,anonymity,latency_ms,tcp_rtt_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,309,68.6,US,United States,Chase City,Microsoft Corporation,20.98.234.24
-http,34.43.46.91,80,34.43.46.91:80,Elite,401,55.6,US,United States,San Jose,Google LLC,35.230.220.232
-http,34.43.46.91,443,34.43.46.91:443,Elite,405,52.2,US,United States,San Jose,Google LLC,34.143.48.191
-http,43.167.221.153,8080,43.167.221.153:8080,Elite,871,101.3,JP,Japan,Tokyo,Shenzhen Tencent Computer Systems Company Limited,43.167.221.153
-http,103.235.181.245,8080,103.235.181.245:8080,Elite,985,181.2,ID,Indonesia,Padaherang,Indonesia Network Information Center,103.235.181.194
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1020,211.5,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,45.61.133.104,7777,45.61.133.104:7777,Elite,1093,546,US,United States,Las Vegas,RouterHosting LLC,193.176.84.6
-http,196.251.212.52,8081,196.251.212.52:8081,Elite,1449,280.6,ZA,South Africa,Brits,Info-Gro PTY Ltd,196.251.212.52
-http,185.181.8.174,808,185.181.8.174:808,Elite,1738,150.7,NL,Netherlands,Amsterdam,Kamatera Inc,103.45.247.206
-http,5.181.178.46,8080,5.181.178.46:8080,Elite,2363,1181,ID,Indonesia,Jakarta,PT Perwira Media Solusi,202.59.206.58
+http,138.68.60.8,3128,138.68.60.8:3128,Elite,190,23.2,US,United States,San Jose,"DigitalOcean, LLC",138.68.60.8
+http,129.153.97.250,9443,129.153.97.250:9443,Elite,285,142,US,United States,Phoenix,Oracle Corporation,129.153.97.250
+http,159.203.61.169,3128,159.203.61.169:3128,Elite,416,82.4,CA,Canada,Toronto,"DigitalOcean, LLC",159.203.61.169
+http,139.162.78.109,8080,139.162.78.109:8080,Elite,576,97.9,JP,Japan,Tokyo,"Akamai Technologies, Inc.",139.162.78.109
+http,43.167.221.153,8080,43.167.221.153:8080,Elite,610,100.0,JP,Japan,Tokyo,Shenzhen Tencent Computer Systems Company Limited,43.167.221.153
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1018,195.4,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,77.42.95.221,8888,77.42.95.221:8888,Elite,1160,174.5,FI,Finland,Helsinki,Hetzner Online GmbH,66.179.15.114
+http,206.135.47.106,999,206.135.47.106:999,Elite,1952,976,MX,Mexico,Ixtlahuaca de Rayon,IENTC S DE RL DE CV,206.135.47.106
+http,121.101.129.117,8080,121.101.129.117:8080,Elite,2071,1035,ID,Indonesia,Magelang,PT SELARAS CITRA TERABIT,121.101.129.117
+http,103.183.8.243,8080,103.183.8.243:8080,Elite,2258,1129,ID,Indonesia,Tangerang,Indonesia Network Information Center,103.183.8.243
+http,38.43.126.73,999,38.43.126.73:999,Elite,2364,1153.6,CO,Colombia,Guateque,BLUE TELECOMUNICACIONES SAS,38.43.126.195
