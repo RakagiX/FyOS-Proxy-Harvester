@@ -1,10 +1,11 @@
 protocol,ip,port,proxy,anonymity,latency_ms,tcp_rtt_ms,country_code,country,city,isp,egress_ip
-http,209.97.150.167,3128,209.97.150.167:3128,Elite,149,32.8,US,United States,Clifton,"DigitalOcean, LLC",209.97.150.167
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,175,37.0,US,United States,Chase City,Microsoft Corporation,20.98.234.24
-http,167.99.8.113,8017,167.99.8.113:8017,Elite,318,68.5,US,United States,North Bergen,"DigitalOcean, LLC",167.99.8.113
-http,167.99.8.113,8009,167.99.8.113:8009,Elite,340,45.0,US,United States,North Bergen,"DigitalOcean, LLC",167.99.8.113
-http,158.58.187.50,8080,158.58.187.50:8080,Elite,1271,204.2,IR,Iran,Tehran,Faraso Samaneh Pasargad Ltd.,94.20.158.175
-http,154.201.126.44,8080,154.201.126.44:8080,Elite,1346,260.9,IN,India,Dadri,CtrlS,154.201.126.44
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1494,230.5,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,185.181.8.174,808,185.181.8.174:808,Elite,1639,126.3,NL,Netherlands,Amsterdam,Kamatera Inc,103.45.247.206
-http,210.8.69.101,808,210.8.69.101:808,Elite,2412,1288.8,AU,Australia,Canberra,AAPT Limited,210.8.69.101
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,309,68.6,US,United States,Chase City,Microsoft Corporation,20.98.234.24
+http,34.43.46.91,80,34.43.46.91:80,Elite,401,55.6,US,United States,San Jose,Google LLC,35.230.220.232
+http,34.43.46.91,443,34.43.46.91:443,Elite,405,52.2,US,United States,San Jose,Google LLC,34.143.48.191
+http,43.167.221.153,8080,43.167.221.153:8080,Elite,871,101.3,JP,Japan,Tokyo,Shenzhen Tencent Computer Systems Company Limited,43.167.221.153
+http,103.235.181.245,8080,103.235.181.245:8080,Elite,985,181.2,ID,Indonesia,Padaherang,Indonesia Network Information Center,103.235.181.194
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1020,211.5,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,45.61.133.104,7777,45.61.133.104:7777,Elite,1093,546,US,United States,Las Vegas,RouterHosting LLC,193.176.84.6
+http,196.251.212.52,8081,196.251.212.52:8081,Elite,1449,280.6,ZA,South Africa,Brits,Info-Gro PTY Ltd,196.251.212.52
+http,185.181.8.174,808,185.181.8.174:808,Elite,1738,150.7,NL,Netherlands,Amsterdam,Kamatera Inc,103.45.247.206
+http,5.181.178.46,8080,5.181.178.46:8080,Elite,2363,1181,ID,Indonesia,Jakarta,PT Perwira Media Solusi,202.59.206.58
