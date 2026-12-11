@@ -1,13 +1,17 @@
 protocol,ip,port,proxy,anonymity,latency_ms,tcp_rtt_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,284,42.2,US,United States,Chase City,Microsoft Corporation,20.98.234.24
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1192,198.6,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,161.35.70.249,80,161.35.70.249:80,Elite,1195,128.1,DE,Germany,Frankfurt am Main,"DigitalOcean, LLC",161.35.70.249
-http,102.244.78.61,8084,102.244.78.61:8084,Elite,1197,203.2,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8089,102.244.78.61:8089,Elite,1200,197.6,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8081,102.244.78.61:8081,Elite,1205,203.8,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1206,204.4,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1207,203.3,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1209,202.9,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,45.194.3.110,8080,45.194.3.110:8080,Elite,1293,238.1,IN,India,Dadri,CtrlS,45.194.3.110
-http,34.43.46.91,443,34.43.46.91:443,Elite,1551,20.5,US,United States,San Jose,Google LLC,34.143.48.191
-http,34.43.46.91,80,34.43.46.91:80,Elite,1619,20.1,US,United States,San Jose,Google LLC,34.143.48.191
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,242,46.2,US,United States,Chase City,Microsoft Corporation,20.98.234.24
+http,34.43.46.91,80,34.43.46.91:80,Elite,250,30.9,US,United States,San Jose,Google LLC,34.143.48.191
+http,34.43.46.91,443,34.43.46.91:443,Elite,302,33.0,US,United States,San Jose,Google LLC,34.143.61.41
+http,165.154.162.73,8888,165.154.162.73:8888,Elite,620,31.2,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY HK LIMITED,165.154.162.73
+http,43.167.221.153,8080,43.167.221.153:8080,Elite,624,109.4,JP,Japan,Tokyo,Shenzhen Tencent Computer Systems Company Limited,43.167.221.153
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1096,208.0,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,129.153.97.250,9443,129.153.97.250:9443,Elite,1146,3.0,US,United States,Phoenix,Oracle Corporation,129.153.97.250
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1210,193.1,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
+http,102.244.78.61,8081,102.244.78.61:8081,Elite,1212,189.5,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
+http,102.244.78.61,8084,102.244.78.61:8084,Elite,1213,189.3,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
+http,102.244.78.61,8082,102.244.78.61:8082,Elite,1214,191.1,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
+http,102.244.78.61,8086,102.244.78.61:8086,Elite,1216,192.0,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
+http,102.244.78.61,8089,102.244.78.61:8089,Elite,1218,191.8,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,1224,187.8,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
+http,187.172.50.220,999,187.172.50.220:999,Elite,1323,49.2,MX,Mexico,Mazatlan,Uninet S.A. de C.V.,187.172.50.220
+http,200.26.184.32,999,200.26.184.32:999,Elite,2289,1144,DO,Dominican Republic,Santo Domingo Este,"ACOLME TECH, SRL",200.26.184.34
