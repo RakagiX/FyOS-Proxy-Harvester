@@ -1,21 +1,8 @@
 protocol,ip,port,proxy,anonymity,latency_ms,tcp_rtt_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,352,79.0,US,United States,Chase City,Microsoft Corporation,20.98.234.24
-http,34.43.46.91,443,34.43.46.91:443,Elite,671,40.8,US,United States,San Jose,Google LLC,34.143.48.191
-http,89.213.106.98,999,89.213.106.98:999,Elite,714,1087.6,MX,Mexico,Dolores Hidalgo,WIFIMAX CONNECTION S.A.S DE C.V,89.213.106.98
-http,45.26.30.144,8888,45.26.30.144:8888,Elite,983,491,US,United States,Houston,"AT&T Enterprises, LLC",186.247.180.208
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1029,514,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,34.43.46.91,80,34.43.46.91:80,Elite,1297,41.4,US,United States,San Jose,Google LLC,34.143.48.191
-http,102.244.78.61,8084,102.244.78.61:8084,Elite,1359,229.8,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8089,102.244.78.61:8089,Elite,1383,232.6,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1386,229.0,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8081,102.244.78.61:8081,Elite,1393,229.4,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1398,231.1,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8090,102.244.78.61:8090,Elite,1410,234.2,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1418,235.8,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,161.22.33.35,999,161.22.33.35:999,Elite,1454,727,VE,Venezuela,Caracas,"THUNDERNET, C.A.",161.22.33.35
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1456,243.6,CM,Cameroon,Garoua,Orange Cameroun SA,102.244.78.57
-http,54.37.231.212,42313,54.37.231.212:42313,Elite,1535,269.4,FR,France,Roubaix,OVH SAS,54.37.231.212
-http,190.13.151.245,999,190.13.151.245:999,Elite,1580,255.6,CL,Chile,Melipeuco,Telefonica del Sur S.A.,190.13.151.245
-http,202.137.117.211,8080,202.137.117.211:8080,Elite,1830,915,PH,Philippines,Cagayan de Oro,DC Tech Micro Services Inc.,202.137.117.211
-http,89.42.71.196,999,89.42.71.196:999,Elite,1990,995,MX,Mexico,Yurecuaro,OPTICAL LINE TERMINAL SAS DE CV,89.42.71.196
-http,129.153.97.250,9443,129.153.97.250:9443,Elite,2319,1159,US,United States,Phoenix,Oracle Corporation,129.153.97.250
+http,159.203.61.169,3128,159.203.61.169:3128,Elite,169,25.5,CA,Canada,Toronto,"DigitalOcean, LLC",159.203.61.169
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,175,34.6,US,United States,Chase City,Microsoft Corporation,20.98.234.24
+http,134.209.29.120,3128,134.209.29.120:3128,Elite,594,117.7,GB,United Kingdom,London,"DigitalOcean, LLC",134.209.29.120
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1172,232.0,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,34.43.46.91,80,34.43.46.91:80,Elite,1425,28.9,US,United States,San Jose,Google LLC,34.143.55.195
+http,45.194.2.104,8080,45.194.2.104:8080,Elite,1450,232.3,IN,India,Dadri,CtrlS,45.194.2.104
+http,45.167.125.63,999,45.167.125.63:999,Elite,2131,1065,CO,Colombia,Popayan,SEPCOM COMUNICACIONES SAS,190.68.0.102
